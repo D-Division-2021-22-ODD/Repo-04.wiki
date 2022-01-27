@@ -26,4 +26,9 @@ Task 2: Write pugh chart for 4 alternative designs |
 
 ![Sagar](https://user-images.githubusercontent.com/97274824/151416329-e6ecfc97-38bc-434f-ae2c-276957cd6f67.jpeg)
 
+Sagar 
 
+
+![Ravishankar](https://user-images.githubusercontent.com/97274824/151416707-8934c8c8-6c6b-413f-9758-847b1af1faf9.jpeg)
+
+Ravishankar
