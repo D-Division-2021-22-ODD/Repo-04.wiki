@@ -39,4 +39,15 @@ Table 2:Observations from a literature Survey
 | 3 | No. of coins the machine should count | 10 coins/min |
 | 4 |  Materials to be used | Lightweight, waterproof ,non-rusting |
 
-## 1.3 Identifying client 's objectives    
+## 1.3 Identifying client 's objectives 
+
+Step 1 :Prepare  a list of design constraints
+
+| Sl.no. | Objectives |
+| 1 | The machine should be able to sort the coins |
+| 2 | It should be portable |
+| 3 | It should alert after sorting |
+| 4 | Easy to maintain |
+| 5 | Should be hard and durable |
+| 6 | Should be easy to clean |
+| 7 | Signal after completion |
