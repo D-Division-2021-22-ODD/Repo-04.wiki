@@ -13,7 +13,7 @@
 # 2.3 Morphological Chart 
 | S.NO | SUBFUNCTION | MEAN 1 |	MEAN 2 | MEAN 3 | MEAN 4 |
 | ---- | ----------- | ------ | ------ | ------ | ------ |
-| 1 | 	Accept response |  |	
+| 1 | 	Accept response | ![]([Switch.zip](https://github.com/D-Division-2021-22-ODD/Repo-04/files/7951794/Switch.zip))  |	
 | 2 |	Display Response |
 | 3 |	Sense coin |	
 | 4 |	Coin movement |		
