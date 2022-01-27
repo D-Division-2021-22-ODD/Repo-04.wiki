@@ -19,4 +19,8 @@ Task 2: Write pugh chart for 4 alternative designs |
 | Cost | 3 | + | ++ | Datum | + |
 | Score(+) | | 19 | 22 | 0 | 12 |
 | Score(-) | | 12 | 6 | 0 | 6 |
-| Total | | 7 | 16 | 0 | 6 |
+| Total | | 7 | 16 | 0 | 6 | 
+ 
+
+# Sketches
+
