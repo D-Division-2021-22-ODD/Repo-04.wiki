@@ -13,7 +13,7 @@
 # 2.3 Morphological Chart 
 | S.NO | SUBFUNCTION | MEAN 1 |	MEAN 2 | MEAN 3 | MEAN 4 |
 | ---- | ----------- | ------ | ------ | ------ | ------ |
-| 1 | 	Accept response |	
+| 1 | 	Accept response |  |	
 | 2 |	Display Response |
 | 3 |	Sense coin |	
 | 4 |	Coin movement |		
