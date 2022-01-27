@@ -6,25 +6,25 @@ SBM Bank understands the difficulty of its employees in their routine activities
  
 Table 1:Questions And Answers
 
-| Sl.No. | Questions | Answers |
-| ------ | --------- | ------- |
-| 1 |What should be the function of machine ?| It must detect all the coins. |
-| 2 |	Do you want the machine to be portable or non-portable? |	It must be potable machine . |
-| 3 |	What is the number of coins you want the machine to count? |	10 coins /min. |
-| 4 |	Should the machine be automatic or semi automatic? |	semi automatic . |
-| 5 |	What is the space for the machine? |	2ft*2ft*2ft |
-| 6 |	What is the source of power? |	Battery. |
-| 7 |	Do you want any special features? |	should have digital display. |
-| 8 |	What will be the working time of the machine? |	Atleast 5 hrs. |
-| 9 |	When do you expect the delivery of the machine? | 1 month. |
-| 10 |	Do you expect any power saving measures? |	It must standby when not in use. |
-| 11 |	Do you like the machine to be economical? |	It must be user friendly and easy to maintain. |
-| 12 |	Do you want the machine to be lightweight ? |	Machine should be as light as possible. |
-| 13 |	Do you want any other extra features? |	Should alert after sorting the coin. |
-| 14 |	Servicing of machine? |	Servicing the machine should be cheap/cost effective. |
-| 15 |	How do you want the body of machine to be? |	It should be hard and durable and should look good. |
-| 16 |	Maintance of Machine? |	It should be easy to clean, parts must be modular. |
-| 17 |	What is the budget of the machine? |	4000 |
-| 18 |	How do you expect design of machine to be? |	should be simple and attractive. |
-| 19 |	Any design suggestions?	| It should not have any sharp pointing edges. |
-| 20 |	What other features are expected? |	It should have a indicator to signal process completion. |
+| Sl.No. | Questions | Answers | Objectives/Constraints/Functions |
+| ------ | --------- | ------- | -------------------------------- |
+| 1 |What should be the function of machine ?| It must detect all the coins. | Functions |
+| 2 |	Do you want the machine to be portable or non-portable? |	It must be potable machine . | Objectives |
+| 3 |	What is the number of coins you want the machine to count? |	10 coins /min. | Constraints |
+| 4 |	Should the machine be automatic or semi automatic? |	semi automatic . | Objective |
+| 5 |	What is the space for the machine? |	2ft*2ft*2ft | Constraint |
+| 6 |	What is the source of power? |	Battery. | Objectives |
+| 7 |	Do you want any special features? |	should have digital display. | Functions |
+| 8 |	What will be the working time of the machine? |	Atleast 5 hrs. | Constraints |
+| 9 |	When do you expect the delivery of the machine? | 1 month. | Constraints |
+| 10 |	Do you expect any power saving measures? |	It must standby when not in use. | Function |
+| 11 |	Do you like the machine to be economical? |	It must be user friendly and easy to maintain. | Objective |
+| 12 |	Do you want the machine to be lightweight ? |	Machine should be as light as possible. | Constraint |
+| 13 |	Do you want any other extra features? |	Should alert after sorting the coin. | Objective |
+| 14 |	Servicing of machine? |	Servicing the machine should be cheap/cost effective. | Objective |
+| 15 |	How do you want the body of machine to be? |	It should be hard and durable and should look good. | Objective |
+| 16 |	Maintance of Machine? |	It should be easy to clean, parts must be modular. | Objective |
+| 17 |	What is the budget of the machine? |	4000 | Constraint |
+| 18 |	How do you expect design of machine to be? |	should be simple and attractive. | Objective |
+| 19 |	Any design suggestions?	| It should not have any sharp pointing edges. | Constraint |
+| 20 |	What other features are expected? |	It should have a indicator to signal process completion. | Function |
