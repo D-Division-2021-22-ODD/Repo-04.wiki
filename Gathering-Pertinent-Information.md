@@ -12,19 +12,28 @@ What is coin sorting machine? Coin sorting machine is the machine which is used 
 
 ![](https://www.arduino.cc/en/uploads/Main/ArduinoUSB2SerialMicro.jpg)
 
+Arduino uses USB code to upload new code on board and software. It is also used for processing data and showing total coins count value. 
+
 2.IR Sensor
 
 ![](https://m.media-amazon.com/images/I/61gbfMxD+rL._SL1000_.jpg)
+
+1.It detects the coin and sorts coins in different sections
 
 3.Connection wires
 
 ![](https://5.imimg.com/data5/JZ/ZS/WR/SELLER-4193037/connecting-wire-500x500.jpg)
 
+It is used to connect different electrical components.
+
 4.Battery
 
 ![](https://m.media-amazon.com/images/I/61gLEz0aatL._SL1500_.jpg)
+
+It is used to store energy and run the machine.
 
 5.12 C Module
 
 ![](https://m.media-amazon.com/images/I/61xWHXGsnsL._AC_SS450_.jpg)
 
+The data to LCD is transferred bit by bit along a single wire.
