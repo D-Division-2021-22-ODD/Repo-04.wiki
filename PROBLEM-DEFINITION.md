@@ -1,6 +1,6 @@
 # Need Statement
 
-SBM Bank understands the difficulty of its employees in their routine activities.Bank is wishing to make their employees work easier by automating office stationary tools.They wish to automate stapling, punching and gumming etc.
+SBM Bank understands the difficulty of its employees in their routine activities.Bank is wishing to make their employees work easier by automating coin counting marginally.
 
 ## 1.1Question and Answer 
  
@@ -28,3 +28,15 @@ Table 1:Questions And Answers
 | 18 |	How do you expect design of machine to be? |	should be simple and attractive. | Objective |
 | 19 |	Any design suggestions?	| It should not have any sharp pointing edges. | Constraint |
 | 20 |	What other features are expected? |	It should have a indicator to signal process completion. | Function |
+
+## 1.2 Basic Survey and requirements
+Table 2:Observations from a literature Survey
+
+| Sl. No. | Observation from surveys | Requirements |
+| ------- | ------------------------ | ------------ |
+| 1 | Cost | Budget is maximum of Rs.4000 |
+| 2 | Weight | Machine should be light and transportable |
+| 3 | No. of coins the machine should count | 10 coins/min |
+| 4 |  Materials to be used | Lightweight, waterproof ,non-rusting |
+
+## 1.3 Identifying client 's objectives    
