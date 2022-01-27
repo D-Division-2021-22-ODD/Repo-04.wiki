@@ -37,3 +37,11 @@ It is used to store energy and run the machine.
 ![](https://m.media-amazon.com/images/I/61xWHXGsnsL._AC_SS450_.jpg)
 
 The data to LCD is transferred bit by bit along a single wire.
+
+6.Switch 
+
+![](https://cdn1.vectorstock.com/i/1000x1000/91/20/red-pc-electric-switch-vector-14339120.jpg)
+
+It is used to control the power supply to the machine.
+
+
