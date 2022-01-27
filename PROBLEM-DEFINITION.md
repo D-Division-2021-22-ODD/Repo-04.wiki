@@ -44,6 +44,7 @@ Table 2:Observations from a literature Survey
 Step 1 :Prepare  a list of design constraints
 
 | Sl.no. | Objectives |
+| ------ | ---------- |
 | 1 | The machine should be able to sort the coins |
 | 2 | It should be portable |
 | 3 | It should alert after sorting |
@@ -51,3 +52,21 @@ Step 1 :Prepare  a list of design constraints
 | 5 | Should be hard and durable |
 | 6 | Should be easy to clean |
 | 7 | Signal after completion |
+
+### Problem definition version 1.1:-
+
+Design a semi-automatic machine that sorts the coins ,it should be portable,  and should be user friendly.
+
+## 1.4 Identify Constraints 
+
+Step 1: Prepare a list of design constraints 
+
+| Sl.no. | Constraints |
+| ------ | ----------- |
+| 1 | Machine should be lightweight |
+| 2 | No. of coins to be counted |
+| 3 | Cost must be below Rs.4000 |
+| 4 | Space occupied top be 2ft*2ft*2ft |
+| 5 | Working time must be atleast 5 hrs/day |
+| 6 | Delivery time |
+| 7 | Sharp edges must not be there | 
