@@ -13,7 +13,9 @@
 # 2.3 Morphological Chart 
 | S.NO | SUBFUNCTION | MEAN 1 |	MEAN 2 | MEAN 3 | MEAN 4 |
 | ---- | ----------- | ------ | ------ | ------ | ------ |
-| 1 | 	Accept response | ![]([Switch.zip](https://github.com/D-Division-2021-22-ODD/Repo-04/files/7951794/Switch.zip))  |	
+| 1 | 	Accept response | 
+![](<a href="https://www.vectorstock.com/royalty-free-vector/icon-on-and-off-toggle-switch-button-white-design-vector-30148026">Icon on and off toggle switch button white design vector by Robot</a>)
+  |	
 | 2 |	Display Response |
 | 3 |	Sense coin |	
 | 4 |	Coin movement |		
