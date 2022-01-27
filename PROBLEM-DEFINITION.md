@@ -12,7 +12,7 @@
 
 SBM Bank understands the difficulty of its employees in their routine activities.Bank is wishing to make their employees work easier by automating coin counting marginally.
 
-## 1.1Question and Answer 
+## 1.2Question and Answer 
  
 Table 1:Questions And Answers
 
@@ -39,7 +39,7 @@ Table 1:Questions And Answers
 | 19 |	Any design suggestions?	| It should not have any sharp pointing edges. | Constraint |
 | 20 |	What other features are expected? |	It should have a indicator to signal process completion. | Function |
 
-## 1.2 Basic Survey and requirements
+## 1.3 Basic Survey and requirements
 Table 2:Observations from a literature Survey
 
 | Sl. No. | Observation from surveys | Requirements |
@@ -49,7 +49,7 @@ Table 2:Observations from a literature Survey
 | 3 | No. of coins the machine should count | 10 coins/min |
 | 4 |  Materials to be used | Lightweight, waterproof ,non-rusting |
 
-## 1.3 Identifying client 's objectives 
+## 1.4 Identifying client 's objectives 
 
 Step 1 :Prepare  a list of design constraints
 
@@ -67,7 +67,7 @@ Step 1 :Prepare  a list of design constraints
 
 Design a semi-automatic machine that sorts the coins ,it should be portable,  and should be user friendly.
 
-## 1.4 Identify Constraints 
+## 1.5 Identify Constraints 
 
 Step 1: Prepare a list of design constraints 
 
