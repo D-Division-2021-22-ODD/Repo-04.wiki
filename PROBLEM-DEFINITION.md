@@ -1,3 +1,30 @@
 # Need Statement
 
-SBM Bank understands the difficulty of its employees in their routine activities.Bank is wishing to make their employees work easier  
+SBM Bank understands the difficulty of its employees in their routine activities.Bank is wishing to make their employees work easier by automating office stationary tools.They wish to automate stapling, punching and gumming etc.
+
+## 1.1Question and Answer 
+ 
+Table 1:Questions And Answers
+
+| Sl.No. | Questions | Answers |
+| ------ | --------- | ------- |
+| 1 |What should be the function of machine ?| It must detect all the coins. |
+| 2 |	Do you want the machine to be portable or non-portable? |	It must be potable machine . |
+| 3 |	What is the number of coins you want the machine to count? |	10 coins /min. |
+| 4 |	Should the machine be automatic or semi automatic? |	semi automatic . |
+| 5 |	What is the space for the machine? |	2ft*2ft*2ft |
+| 6 |	What is the source of power? |	Battery. |
+| 7 |	Do you want any special features? |	should have digital display. |
+| 8 |	What will be the working time of the machine? |	Atleast 5 hrs. |
+| 9 |	When do you expect the delivery of the machine? | 1 month. |
+| 10 |	Do you expect any power saving measures? |	It must standby when not in use. |
+| 11 |	Do you like the machine to be economical? |	It must be user friendly and easy to maintain. |
+| 12 |	Do you want the machine to be lightweight ? |	Machine should be as light as possible. |
+| 13 |	Do you want any other extra features? |	Should alert after sorting the coin. |
+| 14 |	Servicing of machine ?	Servicing the machine should be cheap/cost effective.
+15	How do you want the body of machine to be ?	It should be hard and durable and should look good.
+16	Maintance of Machine ?	It should be easy to clean, parts must be modular.
+17	What is the budget of the machine ?	<2000
+18	How do you expect design of machine to be ?	should be simple and attractive .
+19	Any design suggestions?	It should not have any sharp pointing edges.
+20	What other features are expected?	It should have a indicator to signal process completion.
