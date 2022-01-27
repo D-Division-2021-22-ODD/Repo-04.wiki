@@ -9,3 +9,5 @@
 | 1 | Coin sorting precision | Accurately without errors |
 | 2 | Indications | Display type of coin , Alert when coin strucks , Indicate when coin comes out |
 | 3 | Other features | Extra port for charging |
+ 
+# 2.3 Morphological Chart 
