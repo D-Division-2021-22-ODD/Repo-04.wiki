@@ -70,3 +70,7 @@ Step 1: Prepare a list of design constraints
 | 5 | Working time must be atleast 5 hrs/day |
 | 6 | Delivery time |
 | 7 | Sharp edges must not be there | 
+
+### Problem definition version 1.2:-
+
+Design a machine sorts the coins which is portable.It should be user friendly. Machine should not exceed the weight  of 2 kg .Machine  should be of dimensions 2ft*2ft*2ft  which can count at least 10 coins/min. It should not exceed the budget of Rs.4000. 
