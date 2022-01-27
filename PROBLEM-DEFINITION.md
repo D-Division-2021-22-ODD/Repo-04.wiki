@@ -21,10 +21,10 @@ Table 1:Questions And Answers
 | 11 |	Do you like the machine to be economical? |	It must be user friendly and easy to maintain. |
 | 12 |	Do you want the machine to be lightweight ? |	Machine should be as light as possible. |
 | 13 |	Do you want any other extra features? |	Should alert after sorting the coin. |
-| 14 |	Servicing of machine ?	Servicing the machine should be cheap/cost effective.
-15	How do you want the body of machine to be ?	It should be hard and durable and should look good.
-16	Maintance of Machine ?	It should be easy to clean, parts must be modular.
-17	What is the budget of the machine ?	<2000
-18	How do you expect design of machine to be ?	should be simple and attractive .
-19	Any design suggestions?	It should not have any sharp pointing edges.
-20	What other features are expected?	It should have a indicator to signal process completion.
+| 14 |	Servicing of machine? |	Servicing the machine should be cheap/cost effective. |
+| 15 |	How do you want the body of machine to be? |	It should be hard and durable and should look good. |
+| 16 |	Maintance of Machine? |	It should be easy to clean, parts must be modular. |
+| 17 |	What is the budget of the machine? |	4000 |
+| 18 |	How do you expect design of machine to be? |	should be simple and attractive. |
+| 19 |	Any design suggestions?	| It should not have any sharp pointing edges. |
+| 20 |	What other features are expected? |	It should have a indicator to signal process completion. |
