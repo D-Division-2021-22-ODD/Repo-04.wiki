@@ -6,7 +6,7 @@ What is coin sorting machine? Coin sorting machine is the machine which is used 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYq5GD1fewFm6uifoxanTyvb6K2sORPWoSXA&usqp=CAU)  
 
-# 3.2 Components Required
+## 3.2 Components Required
 
 1.Arduino USB
 
