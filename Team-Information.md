@@ -1,4 +1,11 @@
 
+## 1.1 Team Information
+| Sl. No. | Student Name | SNR | Roll No. |
+| ------- | ------------ | --- | -------- |
+| 1 | Sagar Dhaduti        | 01fe21bme097 | 436 |
+| 2 | Ravishankar P S      | 01fe21bme098 | 437 |
+| 3 | Korrapati Madhukumar | 01fe21bme099 | 438 |
+| 4 | Harshavardhan        | 01fe21bme100 | 439 |
 # 2.1 Function Tree
 ![function tree](https://user-images.githubusercontent.com/97274824/151375951-6f67d10a-5ef7-4c0e-a411-53f677e084f6.jpeg)
 
